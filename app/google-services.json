@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "499147560825",
+    "firebase_url": "https://chama-a6260-default-rtdb.firebaseio.com",
+    "project_id": "chama-a6260",
+    "storage_bucket": "chama-a6260.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:499147560825:android:8e14957618d2635e8981a8",
+        "android_client_info": {
+          "package_name": "com.chama.chamaauthentication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDBZ11rgJzc4jeJITJGXIzPOn40K1JK8Nc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
